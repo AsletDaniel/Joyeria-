@@ -1,0 +1,6 @@
+# assets heredados del prototipo original que esta demo no usa
+assets/*.png
+assets/*-hd.*
+assets/hero-end.*
+assets/intro-still.*
+.DS_Store
